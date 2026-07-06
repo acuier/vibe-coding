@@ -1,0 +1,20 @@
+# Compiled class files
+*.class
+
+# Output directories
+out/
+
+# Temporary test files
+GenImage.*
+test_puzzle.png
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+*.swp
+*~
+
+# OS files
+Thumbs.db
+.DS_Store
